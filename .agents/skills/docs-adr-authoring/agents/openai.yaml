@@ -1,0 +1,4 @@
+interface:
+  display_name: "Docs ADR Authoring"
+  short_description: "Create and manage immutable Architecture Decision Records under docs/adr/."
+  default_prompt: "Use $docs-adr-authoring to draft or supersede an Architecture Decision Record in docs/adr/."

@@ -1,0 +1,16 @@
+{
+  "name": "codex-plugin-docs-governance",
+  "version": "1.0.0",
+  "description": "STD-DOC-001 표준 기반 프로젝트 문서(docs/)·통합 Wiki·이슈 거버넌스 통합 오케스트레이터와 내용별 6개 전문 스킬 및 AGENTS.md 규칙을 함께 제공하는 OpenAI Codex 플러그인입니다.",
+  "author": {
+    "name": "ai-agents-srp-hub"
+  },
+  "repository": "https://github.com/ai-agents-srp-hub/codex-plugin-docs-governance",
+  "license": "Apache-2.0",
+  "skills": "./.agents/skills/",
+  "interface": {
+    "displayName": "Codex Docs Governance",
+    "category": "Developer Tools",
+    "logo": "./assets/logo.svg"
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Docs Wiki Authoring"
+  short_description: "Design unified platform Wiki structure, user guides, environment maps, and incident runbooks."
+  default_prompt: "Use $docs-wiki-authoring to structure a unified platform Wiki or draft a runbook/guide page."

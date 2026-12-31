@@ -1,0 +1,4 @@
+interface:
+  display_name: "Docs Placement Decision"
+  short_description: "Classify technical content into Git docs/, Wiki, or Issues per STD-DOC-001."
+  default_prompt: "Use $docs-placement-decision to decide whether this content belongs in Git docs/, Wiki, or Issues."

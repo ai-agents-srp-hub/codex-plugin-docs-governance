@@ -1,0 +1,4 @@
+interface:
+  display_name: "Docs Governance Orchestrator"
+  short_description: "Unified entry point to route docs placement, ADR, Wiki, Issue, scaffolding, and audit workflows."
+  default_prompt: "Use $docs-governance to determine and run the right documentation, Wiki, ADR, Issue, or audit workflow."

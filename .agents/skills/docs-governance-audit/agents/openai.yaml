@@ -1,0 +1,4 @@
+interface:
+  display_name: "Docs Governance Audit"
+  short_description: "Audit repository docs/ compliance against STD-DOC-001 and review PR/MR documentation sync."
+  default_prompt: "Use $docs-governance-audit to audit this repository's docs/ governance compliance and produce a remediation plan."

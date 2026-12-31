@@ -1,0 +1,4 @@
+interface:
+  display_name: "Docs Issue Governance"
+  short_description: "Standardize issues, 4-axis labels, cross-repo tracking, and TODO(#N) discipline."
+  default_prompt: "Use $docs-issue-governance to structure an issue, assign 4-axis labels, or link orphan TODO comments."

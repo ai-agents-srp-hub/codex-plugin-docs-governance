@@ -1,0 +1,4 @@
+interface:
+  display_name: "Docs Repo Scaffold"
+  short_description: "Scaffold standard 5-folder docs/ tree, ADR template, and GitLab/GitHub MR/PR templates."
+  default_prompt: "Use $docs-repo-scaffold to initialize the standard docs/ directory tree and platform MR/PR templates."
